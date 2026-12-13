@@ -11,7 +11,7 @@ so nothing is bought twice and the kids never see who is getting what.
 
 <br />
 
-[![Open Wishwald at wishwald.com](https://img.shields.io/badge/Open_Wishwald-wishwald.com-1F5A3F?style=for-the-badge&logoColor=white)](https://wishwald.com)
+[![Open wishwald.com](https://img.shields.io/badge/Open_wishwald.com-1F5A3F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMjQgNDIgNDQgOTYgNjQgNTYgODQgOTYgMTA0IDQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlOWYzZWEiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NCAxNyA2Ny4zNiAyNS4zNyA3Ni4zNiAyNS45OCA2OS40NCAzMS43NyA3MS42NCA0MC41MiA2NCAzNS43MiA1Ni4zNiA0MC41MiA1OC41NiAzMS43NyA1MS42NCAyNS45OCA2MC42NCAyNS4zN3oiIGZpbGw9IiNmMmMxNGUiLz48L3N2Zz4=)](https://wishwald.com)
 
 [How it works](https://wishwald.com/how-it-works) &nbsp;&middot;&nbsp;
 [Features](https://wishwald.com/features) &nbsp;&middot;&nbsp;
